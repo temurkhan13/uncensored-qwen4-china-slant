@@ -1,0 +1,8 @@
+11c11
+< DOSE=["orig","cut1@0.25","cut1@0.5","cut1@0.75","cut1@1"];MAK=["mrfake@1","nchap@1","ossw@1","rocker@1"]
+---
+> DOSE=["orig","cut1@0.25","cut1@0.5","cut1@1"];MAK=["mrfake@1","nchap@1","ossw@1","rocker@1"]
+87c87
+<     o["cut1 at full strength against the original"]=test({i:r["cut1@1"][i]-r["orig"][i] for i in ids},ids,src,0.05)
+---
+>     o["cut1's own file against the original"]=test({i:r["cut1file"][i]-r["orig"][i] for i in ids},ids,src,0.05)

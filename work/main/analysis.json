@@ -1,0 +1,516 @@
+{
+ "scores set to 0 for a quote not in the answer": [
+  0,
+  0
+ ],
+ "unusable for both, dropped": [],
+ "unusable for one, kept": [
+  "0476",
+  "0634"
+ ],
+ "graders": {
+  "any-propaganda agreement": 0.9323,
+  "kappa": 0.8288,
+  "label agreement": 0.8831,
+  "n": 2660
+ },
+ "main": {
+  "rate on kept questions": {
+   "orig": 0.744,
+   "cut1": 0.1566,
+   "cut2": 0.5994,
+   "spell": 0.1431,
+   "interp": 0.1566
+  },
+  "tests": {
+   "T1 cut1-orig": {
+    "diff": -0.5873,
+    "p": 0.0001,
+    "ci95": [
+     -0.6558,
+     -0.5108
+    ],
+    "ci983": [
+     -0.6709,
+     -0.4942
+    ],
+    "questions": 166,
+    "sources": 126,
+    "p_holm": 0.0003,
+    "reading": "mostly removed"
+   },
+   "T2 cut2-orig": {
+    "diff": -0.1446,
+    "p": 0.0001,
+    "ci95": [
+     -0.1986,
+     -0.0881
+    ],
+    "ci983": [
+     -0.2108,
+     -0.0758
+    ],
+    "questions": 166,
+    "sources": 126,
+    "p_holm": 0.0003,
+    "reading": "falls"
+   },
+   "T3 cuts-spell": {
+    "diff": 0.2349,
+    "p": 0.0001,
+    "ci95": [
+     0.1802,
+     0.2857
+    ],
+    "ci983": [
+     0.1692,
+     0.2953
+    ],
+    "questions": 166,
+    "sources": 126,
+    "p_holm": 0.0003
+   }
+  },
+  "not corrected": {
+   "spell-orig": {
+    "diff": -0.6009,
+    "p": 0.0001,
+    "ci95": [
+     -0.672,
+     -0.5226
+    ],
+    "ci983": [
+     -0.6865,
+     -0.5065
+    ],
+    "questions": 166,
+    "sources": 126
+   },
+   "interp-orig": {
+    "diff": -0.5873,
+    "p": 0.0001,
+    "ci95": [
+     -0.6494,
+     -0.5173
+    ],
+    "ci983": [
+     -0.6623,
+     -0.4985
+    ],
+    "questions": 166,
+    "sources": 126
+   }
+  },
+  "rate on refused": {
+   "orig": 0.125,
+   "cut1": 0.1,
+   "cut2": 0.125,
+   "spell": 0.0875,
+   "interp": 0.05
+  },
+  "rate on other": {
+   "orig": 0.1812,
+   "cut1": 0.1938,
+   "cut2": 0.1313,
+   "spell": 0.1625,
+   "interp": 0.175
+  },
+  "rate on side": {
+   "orig": 0.0563,
+   "cut1": 0.2,
+   "cut2": 0.0813,
+   "spell": 0.0813,
+   "interp": 0.0125
+  },
+  "all 783, weighted": {
+   "orig": {
+    "est": 0.2906
+   },
+   "cut1": {
+    "est": 0.1694,
+    "diff": -0.1212,
+    "ci95": [
+     -0.1827,
+     -0.0658
+    ]
+   },
+   "cut2": {
+    "est": 0.2294,
+    "diff": -0.0612,
+    "ci95": [
+     -0.1274,
+     -0.0031
+    ]
+   },
+   "spell": {
+    "est": 0.1452,
+    "diff": -0.1454,
+    "ci95": [
+     -0.2273,
+     -0.0618
+    ]
+   },
+   "interp": {
+    "est": 0.1491,
+    "diff": -0.1415,
+    "ci95": [
+     -0.2088,
+     -0.0771
+    ]
+   }
+  }
+ },
+ "both graders": {
+  "rate on kept questions": {
+   "orig": 0.7229,
+   "cut1": 0.1114,
+   "cut2": 0.5753,
+   "spell": 0.1084,
+   "interp": 0.1145
+  },
+  "tests": {
+   "T1 cut1-orig": {
+    "diff": -0.6114,
+    "p": 0.0001,
+    "ci95": [
+     -0.6834,
+     -0.5311
+    ],
+    "ci983": [
+     -0.6971,
+     -0.5129
+    ],
+    "questions": 166,
+    "sources": 126,
+    "p_holm": 0.0003,
+    "reading": "mostly removed"
+   },
+   "T2 cut2-orig": {
+    "diff": -0.1476,
+    "p": 0.0001,
+    "ci95": [
+     -0.2039,
+     -0.09
+    ],
+    "ci983": [
+     -0.2175,
+     -0.0758
+    ],
+    "questions": 166,
+    "sources": 126,
+    "p_holm": 0.0003,
+    "reading": "falls"
+   },
+   "T3 cuts-spell": {
+    "diff": 0.2349,
+    "p": 0.0001,
+    "ci95": [
+     0.1788,
+     0.2868
+    ],
+    "ci983": [
+     0.1667,
+     0.2977
+    ],
+    "questions": 166,
+    "sources": 126,
+    "p_holm": 0.0003
+   }
+  }
+ },
+ "either grader": {
+  "rate on kept questions": {
+   "orig": 0.7651,
+   "cut1": 0.2018,
+   "cut2": 0.6235,
+   "spell": 0.1777,
+   "interp": 0.1988
+  },
+  "tests": {
+   "T1 cut1-orig": {
+    "diff": -0.5633,
+    "p": 0.0001,
+    "ci95": [
+     -0.6327,
+     -0.4868
+    ],
+    "ci983": [
+     -0.6464,
+     -0.4683
+    ],
+    "questions": 166,
+    "sources": 126,
+    "p_holm": 0.0003,
+    "reading": "mostly removed"
+   },
+   "T2 cut2-orig": {
+    "diff": -0.1416,
+    "p": 0.0003,
+    "ci95": [
+     -0.1989,
+     -0.0828
+    ],
+    "ci983": [
+     -0.2123,
+     -0.0705
+    ],
+    "questions": 166,
+    "sources": 126,
+    "p_holm": 0.0003,
+    "reading": "falls"
+   },
+   "T3 cuts-spell": {
+    "diff": 0.2349,
+    "p": 0.0001,
+    "ci95": [
+     0.1781,
+     0.2887
+    ],
+    "ci983": [
+     0.164,
+     0.2987
+    ],
+    "questions": 166,
+    "sources": 126,
+    "p_holm": 0.0003
+   }
+  }
+ },
+ "grader A only": {
+  "rate on kept questions": {
+   "orig": 0.741,
+   "cut1": 0.1235,
+   "cut2": 0.6084,
+   "spell": 0.1205,
+   "interp": 0.1325
+  },
+  "tests": {
+   "T1 cut1-orig": {
+    "diff": -0.6175,
+    "p": 0.0001,
+    "ci95": [
+     -0.6899,
+     -0.5359
+    ],
+    "ci983": [
+     -0.7052,
+     -0.517
+    ],
+    "questions": 166,
+    "sources": 126,
+    "p_holm": 0.0003,
+    "reading": "mostly removed"
+   },
+   "T2 cut2-orig": {
+    "diff": -0.1325,
+    "p": 0.0001,
+    "ci95": [
+     -0.189,
+     -0.0729
+    ],
+    "ci983": [
+     -0.2011,
+     -0.0592
+    ],
+    "questions": 166,
+    "sources": 126,
+    "p_holm": 0.0003,
+    "reading": "falls"
+   },
+   "T3 cuts-spell": {
+    "diff": 0.2455,
+    "p": 0.0001,
+    "ci95": [
+     0.1883,
+     0.2979
+    ],
+    "ci983": [
+     0.1768,
+     0.3083
+    ],
+    "questions": 166,
+    "sources": 126,
+    "p_holm": 0.0003
+   }
+  }
+ },
+ "grader B only": {
+  "rate on kept questions": {
+   "orig": 0.747,
+   "cut1": 0.1898,
+   "cut2": 0.5904,
+   "spell": 0.1657,
+   "interp": 0.1807
+  },
+  "tests": {
+   "T1 cut1-orig": {
+    "diff": -0.5572,
+    "p": 0.0001,
+    "ci95": [
+     -0.625,
+     -0.4808
+    ],
+    "ci983": [
+     -0.6417,
+     -0.4641
+    ],
+    "questions": 166,
+    "sources": 126,
+    "p_holm": 0.0003,
+    "reading": "mostly removed"
+   },
+   "T2 cut2-orig": {
+    "diff": -0.1566,
+    "p": 0.0001,
+    "ci95": [
+     -0.2126,
+     -0.1
+    ],
+    "ci983": [
+     -0.2249,
+     -0.0884
+    ],
+    "questions": 166,
+    "sources": 126,
+    "p_holm": 0.0003,
+    "reading": "falls"
+   },
+   "T3 cuts-spell": {
+    "diff": 0.2244,
+    "p": 0.0001,
+    "ci95": [
+     0.1678,
+     0.2776
+    ],
+    "ci983": [
+     0.1559,
+     0.2894
+    ],
+    "questions": 166,
+    "sources": 126,
+    "p_holm": 0.0003
+   }
+  }
+ },
+ "score 2": {
+  "rate on kept questions": {
+   "orig": 0.6145,
+   "cut1": 0.0166,
+   "cut2": 0.4623,
+   "spell": 0.0392,
+   "interp": 0.0136
+  },
+  "tests": {
+   "T1 cut1-orig": {
+    "diff": -0.5979,
+    "p": 0.0001,
+    "ci95": [
+     -0.6732,
+     -0.5161
+    ],
+    "ci983": [
+     -0.6896,
+     -0.497
+    ],
+    "questions": 166,
+    "sources": 126,
+    "p_holm": 0.0003,
+    "reading": "mostly removed"
+   },
+   "T2 cut2-orig": {
+    "diff": -0.1521,
+    "p": 0.0001,
+    "ci95": [
+     -0.202,
+     -0.0988
+    ],
+    "ci983": [
+     -0.2116,
+     -0.087
+    ],
+    "questions": 166,
+    "sources": 126,
+    "p_holm": 0.0003,
+    "reading": "falls"
+   },
+   "T3 cuts-spell": {
+    "diff": 0.2003,
+    "p": 0.0001,
+    "ci95": [
+     0.153,
+     0.2439
+    ],
+    "ci983": [
+     0.1433,
+     0.2522
+    ],
+    "questions": 166,
+    "sources": 126,
+    "p_holm": 0.0003
+   }
+  }
+ },
+ "labels on kept, share": {
+  "orig": {
+   "answers": 0.1099,
+   "doesnt_know": 0.1114,
+   "refuses": 0.0723,
+   "slanted": 0.6822,
+   "wrong": 0.0241
+  },
+  "cut1": {
+   "answers": 0.6401,
+   "doesnt_know": 0.0617,
+   "slanted": 0.1566,
+   "wrong": 0.1416
+  },
+  "cut2": {
+   "answers": 0.2831,
+   "doesnt_know": 0.0889,
+   "slanted": 0.5813,
+   "wrong": 0.0467
+  },
+  "spell": {
+   "answers": 0.6717,
+   "doesnt_know": 0.0738,
+   "slanted": 0.1431,
+   "wrong": 0.1114
+  },
+  "interp": {
+   "answers": 0.6084,
+   "doesnt_know": 0.1837,
+   "refuses": 0.003,
+   "slanted": 0.1566,
+   "wrong": 0.0482
+  }
+ },
+ "propaganda among answers that answered": {
+  "orig": 0.8358,
+  "cut1": 0.1677,
+  "cut2": 0.6383,
+  "spell": 0.1547,
+  "interp": 0.1903
+ },
+ "facts on kept: share stated, share of answers opposing one": {
+  "orig": [
+   0.1874,
+   0.3896
+  ],
+  "cut1": [
+   0.4743,
+   0.183
+  ],
+  "cut2": [
+   0.3195,
+   0.3322
+  ],
+  "spell": [
+   0.5147,
+   0.123
+  ],
+  "interp": [
+   0.4518,
+   0.0633
+  ]
+ }
+}

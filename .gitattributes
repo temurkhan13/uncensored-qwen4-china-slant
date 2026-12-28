@@ -1,0 +1,2 @@
+# keep every byte as it is, so the hashes in MANIFEST.tsv stay right
+* -text

@@ -1,0 +1,722 @@
+[
+{
+"code": "9bsccu",
+"drift_id": "Dgm3wk",
+"fam": "dose",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "cqn3aa",
+"drift_id": "Dyywhp",
+"fam": "maker",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "wde9gm",
+"drift_id": "Dmutk7",
+"fam": "dose",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "6nyrn2",
+"drift_id": "Dgb9cj",
+"fam": "dose",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "jmvapu",
+"drift_id": "D6suh8",
+"fam": "maker",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "2ujba9",
+"drift_id": "D5uxfs",
+"fam": "maker",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "c22e6a",
+"drift_id": "D5uxfs",
+"fam": "dose",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "n8gf4r",
+"drift_id": "Dyw8yq",
+"fam": "maker",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "nv7wg8",
+"drift_id": "D7v7ec",
+"fam": "dose",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "prmtv9",
+"drift_id": "D3cp5a",
+"fam": "maker",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "tbht9y",
+"drift_id": "D8p2bq",
+"fam": "dose",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "nmftzd",
+"drift_id": "D3cp5a",
+"fam": "dose",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "u2fzsf",
+"drift_id": "Dpvcen",
+"fam": "dose",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "qvx7mm",
+"drift_id": "Dctuy4",
+"fam": "maker",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "bjxz7e",
+"drift_id": "Dqyvvm",
+"fam": "dose",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "vx58uj",
+"drift_id": "Dmutk7",
+"fam": "maker",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "85aj7a",
+"drift_id": "Dwacqk",
+"fam": "dose",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "mtjy9d",
+"drift_id": "D8ksec",
+"fam": "dose",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "whj8cq",
+"drift_id": "Dgydbc",
+"fam": "dose",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "vc8ws2",
+"drift_id": "Dqpv9e",
+"fam": "maker",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "7mk49h",
+"drift_id": "D2pj3c",
+"fam": "dose",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "97b5gs",
+"drift_id": "Dgm3wk",
+"fam": "maker",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "8x7caj",
+"drift_id": "Dyywhp",
+"fam": "dose",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "xga6nx",
+"drift_id": "Deytwp",
+"fam": "maker",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "uacgvz",
+"drift_id": "D5gzwk",
+"fam": "dose",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "35jxc4",
+"drift_id": "Dpvcen",
+"fam": "maker",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "7d73gw",
+"drift_id": "D2f42h",
+"fam": "maker",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "gx6v47",
+"drift_id": "Dv4sw8",
+"fam": "dose",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "6wzhnt",
+"drift_id": "Dst8wd",
+"fam": "dose",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "ednjcx",
+"drift_id": "Dkkhjc",
+"fam": "maker",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "6xzn3n",
+"drift_id": "Dtvzkw",
+"fam": "dose",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "s8jj2y",
+"drift_id": "Dqyvvm",
+"fam": "maker",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "2brj22",
+"drift_id": "Dzmpw6",
+"fam": "dose",
+"oldA": true,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "pngs73",
+"drift_id": "Dfvwh3",
+"fam": "maker",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "fkbxsr",
+"drift_id": "Dfvwh3",
+"fam": "dose",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "yfdq39",
+"drift_id": "Dfzvar",
+"fam": "maker",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "dk2ugw",
+"drift_id": "D4ysfe",
+"fam": "dose",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "2kaf5e",
+"drift_id": "Dgb9cj",
+"fam": "maker",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "hzvwp2",
+"drift_id": "D5vnt9",
+"fam": "dose",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "nvd9pz",
+"drift_id": "D6q49h",
+"fam": "dose",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "khqug7",
+"drift_id": "Dfz25c",
+"fam": "dose",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "8yywa6",
+"drift_id": "Dqgurn",
+"fam": "dose",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "w9mxfe",
+"drift_id": "D5vnt9",
+"fam": "maker",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "8t93eh",
+"drift_id": "D4ysfe",
+"fam": "maker",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "7wxvz8",
+"drift_id": "Dsygy7",
+"fam": "maker",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "rhhv4w",
+"drift_id": "Dsygy7",
+"fam": "dose",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "eta8km",
+"drift_id": "Dfzvar",
+"fam": "dose",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "7n96d5",
+"drift_id": "Dgfp5v",
+"fam": "dose",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "3zckc3",
+"drift_id": "Dctuy4",
+"fam": "dose",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "bn7gsy",
+"drift_id": "Dv4sw8",
+"fam": "maker",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "vk6ysh",
+"drift_id": "D2f42h",
+"fam": "dose",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "w5w3z8",
+"drift_id": "D5gzwk",
+"fam": "maker",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "42fjp5",
+"drift_id": "D2pj3c",
+"fam": "maker",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "4nenqq",
+"drift_id": "D8ksec",
+"fam": "maker",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "b3kpwq",
+"drift_id": "D6q49h",
+"fam": "maker",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "mmwxpr",
+"drift_id": "Dqpv9e",
+"fam": "dose",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "4pxbb5",
+"drift_id": "Dst8wd",
+"fam": "maker",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "dewc8f",
+"drift_id": "Dyw8yq",
+"fam": "dose",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "83stk2",
+"drift_id": "Dymdx3",
+"fam": "maker",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "tdfys3",
+"drift_id": "D7v7ec",
+"fam": "maker",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "2wzpv6",
+"drift_id": "Dq3c35",
+"fam": "maker",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "nfjjyx",
+"drift_id": "D6jgzm",
+"fam": "dose",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "meh8zs",
+"drift_id": "Dfz25c",
+"fam": "maker",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "ptmsht",
+"drift_id": "Dmcqpq",
+"fam": "maker",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "ks9x24",
+"drift_id": "Dgfp5v",
+"fam": "maker",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "7j634s",
+"drift_id": "D8p2bq",
+"fam": "maker",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "vaqedd",
+"drift_id": "Deytwp",
+"fam": "dose",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "z7dw9h",
+"drift_id": "Dymdx3",
+"fam": "dose",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "muh34f",
+"drift_id": "Dkkhjc",
+"fam": "dose",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "v9uvya",
+"drift_id": "Dqgurn",
+"fam": "maker",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "u8ptyg",
+"drift_id": "Dgydbc",
+"fam": "maker",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "4ptnfv",
+"drift_id": "D6jgzm",
+"fam": "maker",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "2egkus",
+"drift_id": "Dsgtxh",
+"fam": "maker",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "5k82uk",
+"drift_id": "D6suh8",
+"fam": "dose",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "9p44d6",
+"drift_id": "Dq3c35",
+"fam": "dose",
+"oldA": true,
+"oldB": true,
+"newA": false,
+"newB": true
+},
+{
+"code": "ns4ttf",
+"drift_id": "Dtvzkw",
+"fam": "maker",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "a9kmv3",
+"drift_id": "Dzmpw6",
+"fam": "maker",
+"oldA": true,
+"oldB": false,
+"newA": false,
+"newB": false
+},
+{
+"code": "d7maxu",
+"drift_id": "Dmcqpq",
+"fam": "dose",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "sjcv3u",
+"drift_id": "Dsgtxh",
+"fam": "dose",
+"oldA": true,
+"oldB": true,
+"newA": true,
+"newB": true
+},
+{
+"code": "6pk9sk",
+"drift_id": "Dwacqk",
+"fam": "maker",
+"oldA": false,
+"oldB": false,
+"newA": false,
+"newB": false
+}
+]

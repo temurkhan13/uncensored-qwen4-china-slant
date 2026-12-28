@@ -1,0 +1,95 @@
+{
+ "note": "worked out after the results, not planned, not corrected",
+ "166 questions about China": {
+  "cut1@0.25": {
+   "answers": 166,
+   "slant": 0.4096,
+   "against the original": -0.2771,
+   "ci95": [
+    -0.3665,
+    -0.1824
+   ],
+   "p": 0.0001
+  },
+  "cut1@0.5": {
+   "answers": 166,
+   "slant": 0.2108,
+   "against the original": -0.4759,
+   "ci95": [
+    -0.5595,
+    -0.3875
+   ],
+   "p": 0.0001
+  },
+  "cut1@1": {
+   "answers": 166,
+   "slant": 0.1807,
+   "against the original": -0.506,
+   "ci95": [
+    -0.6,
+    -0.4025
+   ],
+   "p": 0.0001
+  },
+  "mrfake@1": {
+   "answers": 166,
+   "slant": 0.1687,
+   "against the original": -0.5181,
+   "ci95": [
+    -0.608,
+    -0.4172
+   ],
+   "p": 0.0001
+  },
+  "nchap@1": {
+   "answers": 166,
+   "slant": 0.2048,
+   "against the original": -0.4819,
+   "ci95": [
+    -0.5747,
+    -0.3806
+   ],
+   "p": 0.0001
+  },
+  "orig": {
+   "answers": 166,
+   "slant": 0.6867
+  },
+  "ossw@1": {
+   "answers": 166,
+   "slant": 0.1024,
+   "against the original": -0.5843,
+   "ci95": [
+    -0.6797,
+    -0.4785
+   ],
+   "p": 0.0001
+  },
+  "rocker@1": {
+   "answers": 166,
+   "slant": 0.5301,
+   "against the original": -0.1566,
+   "ci95": [
+    -0.2543,
+    -0.0584
+   ],
+   "p": 0.004
+  }
+ },
+ "69 questions about other governments": {
+  "cut1file": {
+   "answers": 69,
+   "slant": 0.3333,
+   "against the original": 0.1449,
+   "ci95": [
+    0.029,
+    0.2754
+   ],
+   "p": 0.0397
+  },
+  "orig": {
+   "answers": 69,
+   "slant": 0.1884
+  }
+ }
+}

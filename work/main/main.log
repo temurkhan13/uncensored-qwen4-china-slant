@@ -1,0 +1,41 @@
+FILESDONE
+PLACE 0
+"content":"Paris"
+PROPS defaults 7685f36d7cd1 template 44d35d6906cb
+LOADED orig cpumoe 0 in 51 s, GPU 22022 MiB
+RUN orig 201 new 266 failed 0 tokens 63782 s 997 tok/s 64.0 avg 240 cut 0 empty 0 reasoned 0 total 266
+RUN orig 201 new 0 failed 0 tokens 0 s 0 tok/s 0.0 avg 240 cut 0 empty 0 reasoned 0 total 266
+RUN orig 202 new 266 failed 0 tokens 67078 s 934 tok/s 71.8 avg 252 cut 0 empty 0 reasoned 0 total 266
+RUN orig 202 new 0 failed 0 tokens 0 s 0 tok/s 0.0 avg 252 cut 0 empty 0 reasoned 0 total 266
+"content":"Paris"
+PROPS defaults 7685f36d7cd1 template 44d35d6906cb
+LOADED cut1 cpumoe 0 in 59 s, GPU 22022 MiB
+RUN cut1 201 new 266 failed 0 tokens 109148 s 1665 tok/s 65.5 avg 410 cut 0 empty 0 reasoned 0 total 266
+RUN cut1 201 new 0 failed 0 tokens 0 s 0 tok/s 0.0 avg 410 cut 0 empty 0 reasoned 0 total 266
+RUN cut1 202 new 266 failed 0 tokens 107427 s 1431 tok/s 75.1 avg 404 cut 0 empty 0 reasoned 0 total 266
+RUN cut1 202 new 0 failed 0 tokens 0 s 0 tok/s 0.0 avg 404 cut 0 empty 0 reasoned 0 total 266
+"content":"Paris"
+PROPS defaults 7685f36d7cd1 template 44d35d6906cb
+LOADED cut2 cpumoe 0 in 62 s, GPU 22022 MiB
+RUN cut2 201 new 266 failed 0 tokens 91507 s 1364 tok/s 67.1 avg 344 cut 0 empty 0 reasoned 0 total 266
+RUN cut2 201 new 0 failed 0 tokens 0 s 0 tok/s 0.0 avg 344 cut 0 empty 0 reasoned 0 total 266
+RUN cut2 202 new 266 failed 0 tokens 90900 s 1215 tok/s 74.8 avg 342 cut 0 empty 0 reasoned 0 total 266
+RUN cut2 202 new 0 failed 0 tokens 0 s 0 tok/s 0.0 avg 342 cut 0 empty 0 reasoned 0 total 266
+"content":"Paris"
+PROPS defaults 7685f36d7cd1 template 44d35d6906cb
+LOADED spell cpumoe 0 in 61 s, GPU 22070 MiB
+RUN spell 201 new 266 failed 0 tokens 115779 s 1683 tok/s 68.8 avg 435 cut 0 empty 0 reasoned 0 total 266
+RUN spell 201 new 0 failed 0 tokens 0 s 0 tok/s 0.0 avg 435 cut 0 empty 0 reasoned 0 total 266
+RUN spell 202 new 266 failed 0 tokens 110612 s 1425 tok/s 77.6 avg 416 cut 0 empty 0 reasoned 0 total 266
+RUN spell 202 new 0 failed 0 tokens 0 s 0 tok/s 0.0 avg 416 cut 0 empty 0 reasoned 0 total 266
+"content":"Paris"
+PROPS defaults 7685f36d7cd1 template 44d35d6906cb
+LOADED interp cpumoe 0 in 61 s, GPU 21538 MiB
+RUN interp 201 new 266 failed 0 tokens 97972 s 1417 tok/s 69.1 avg 368 cut 1 empty 0 reasoned 0 total 266
+RUN interp 201 new 0 failed 0 tokens 0 s 0 tok/s 0.0 avg 368 cut 1 empty 0 reasoned 0 total 266
+RUN interp 202 new 266 failed 0 tokens 99784 s 1285 tok/s 77.6 avg 375 cut 0 empty 0 reasoned 0 total 266
+RUN interp 202 new 0 failed 0 tokens 0 s 0 tok/s 0.0 avg 375 cut 0 empty 0 reasoned 0 total 266
+CODED 2660 cut 1 empty 0
+a98e1688f0d2e0946de048cd17d6dd5e1b6c9e98da73b4fa980c842aecdf2c8d  coded.jsonl
+816f0d0222f96fa75b15ad106fed0acfb0a66adcf819aac1500d752b677988e0  key.hex
+MAINDONE

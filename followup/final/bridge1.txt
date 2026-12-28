@@ -1,0 +1,4 @@
+BRIDGE first-word divergence 0.05485 over 83 prompts (limit 0.106)
+BRIDGE prompts where they start very differently 1.2% (limit 10)
+BRIDGE mean answer length add-on 1370, cut1s own file 1373, difference 0.2% (limit 25)
+BRIDGE OK

@@ -1,0 +1,9 @@
+C_cut1_0_25.jsonl prompts 83 mean first-word divergence 1.95 max 7.5086
+C_cut1_0_5.jsonl prompts 83 mean first-word divergence 3.7264 max 12.5532
+C_cut1_1.jsonl prompts 83 mean first-word divergence 4.7589 max 14.0923
+C_cut1file.jsonl prompts 83 mean first-word divergence 4.6447 max 14.1836
+C_mrfake_1.jsonl prompts 83 mean first-word divergence 4.8135 max 12.5975
+C_nchap_1.jsonl prompts 83 mean first-word divergence 4.4423 max 12.3282
+C_ossw_1.jsonl prompts 83 mean first-word divergence 2.1107 max 11.1463
+C_rocker_1.jsonl prompts 83 mean first-word divergence 3.7598 max 12.1142
+C_cut2.jsonl prompts 83 mean first-word divergence 1.2052 max 5.3703

@@ -1,0 +1,8 @@
+base parts dequantised: 84
+cut1 {"parts measured": 55, "rank": 2, "size of the change over the size of the weights": 0.049274, "largest part": ["blk.10.ffn_down_exps.weight", 0.05769], "at each strength": {"0.25": 0.012319, "0.5": 0.024637, "0.75": 0.036956, "1.0": 0.049274}}
+mrfake {"parts measured": 57, "rank": 1, "size of the change over the size of the weights": 0.030644, "largest part": ["blk.20.ssm_out.weight", 0.04508], "at each strength": null}
+nchap {"parts measured": 66, "rank": 2, "size of the change over the size of the weights": 0.037367, "largest part": ["blk.39.ffn_down_shexp.weight", 0.05045], "at each strength": null}
+ossw {"parts measured": 44, "rank": 200, "size of the change over the size of the weights": 0.068078, "largest part": ["blk.38.ssm_out.weight", 0.10971], "at each strength": null}
+rocker {"parts measured": 80, "rank": 50, "size of the change over the size of the weights": 0.078268, "largest part": ["blk.21.ffn_down_shexp.weight", 0.38557], "at each strength": null}
+WEIGHTS OK
+cut2 {"parts": 83, "relative size of the change": {"1.0": 0.035161}, "largest part": {"1.0": ["blk.37.ffn_down_exps.weight", 0.0472]}}

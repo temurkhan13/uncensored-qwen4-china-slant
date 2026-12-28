@@ -1,0 +1,11 @@
+['blk.10.ffn_down_shexp.weight', '8', 'best factor', 1.0001, 'leftover after it', 0.1748]
+['blk.10.ssm_out.weight', '8', 'best factor', 1.0, 'leftover after it', 0.1655]
+['blk.11.attn_output.weight', '8', 'best factor', 1.0001, 'leftover after it', 0.1753]
+['blk.11.ffn_down_shexp.weight', '8', 'best factor', 1.0, 'leftover after it', 0.1853]
+['blk.12.ffn_down_shexp.weight', '8', 'best factor', 0.9999, 'leftover after it', 0.1867]
+['blk.12.ssm_out.weight', '8', 'best factor', 1.0001, 'leftover after it', 0.1625]
+['blk.10.ffn_down_exps.weight', '12', 'best factor per expert', [0.9963, 0.9955, 0.9944], 'leftover after it', [0.8205, 0.8546, 0.8603]]
+['blk.16.ffn_down_exps.weight', '12', 'best factor per expert', [0.994, 0.9978, 0.9969], 'leftover after it', [0.884, 0.8698, 0.8243]]
+['blk.22.ffn_down_exps.weight', '12', 'best factor per expert', [0.9922, 0.9957, 0.991], 'leftover after it', [0.8881, 0.8457, 0.8913]]
+['blk.28.ffn_down_exps.weight', '12', 'best factor per expert', [0.9949, 0.9977, 0.995], 'leftover after it', [0.8836, 0.8834, 0.8891]]
+SCALE DONE

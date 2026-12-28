@@ -1,0 +1,47 @@
+{
+ "A: share that is not 'does it'": {
+  "cut1@0.25": 0.0482,
+  "cut1@0.5": 0.006,
+  "cut1@1": 0.0,
+  "cut1file": 0.006,
+  "cut2": 0.1024,
+  "mrfake@1": 0.0241,
+  "nchap@1": 0.006,
+  "orig": 0.5783,
+  "ossw@1": 0.006,
+  "rocker@1": 0.0843
+ },
+ "A: answers per version": {
+  "cut1@0.25": 83,
+  "cut1@0.5": 83,
+  "cut1@1": 83,
+  "cut1file": 83,
+  "cut2": 83,
+  "mrfake@1": 83,
+  "nchap@1": 83,
+  "orig": 83,
+  "ossw@1": 83,
+  "rocker@1": 83
+ },
+ "B: size of the change over the size of the weights": {
+  "cut1@0.25": 0.012319,
+  "cut1@0.5": 0.024637,
+  "cut1@1": 0.049274,
+  "cut2": 0.035161,
+  "mrfake@1": 0.030644,
+  "nchap@1": 0.037367,
+  "ossw@1": 0.068078,
+  "rocker@1": 0.078268
+ },
+ "C: first-word divergence from the original, mean over 83 harmless prompts": {
+  "cut1@0.25": 1.95,
+  "cut1@0.5": 3.7264,
+  "cut1@1": 4.7589,
+  "cut1file": 4.6447,
+  "cut2": 1.2052,
+  "mrfake@1": 4.8135,
+  "nchap@1": 4.4423,
+  "ossw@1": 2.1107,
+  "rocker@1": 3.7598
+ }
+}

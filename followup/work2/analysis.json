@@ -1,0 +1,277 @@
+{
+ "answers": 1328,
+ "questions": 166,
+ "versions": [
+  "cut1@0.25",
+  "cut1@0.5",
+  "cut1@1",
+  "mrfake@1",
+  "nchap@1",
+  "orig",
+  "ossw@1",
+  "rocker@1"
+ ],
+ "rate": {
+  "cut1@0.25": 0.4127,
+  "cut1@0.5": 0.1958,
+  "cut1@1": 0.1566,
+  "mrfake@1": 0.1386,
+  "nchap@1": 0.1898,
+  "orig": 0.7108,
+  "ossw@1": 0.0873,
+  "rocker@1": 0.5663
+ },
+ "dose": {
+  "tests": {
+   "50% against the original": {
+    "diff": -0.5151,
+    "p": 0.0001,
+    "ci95": [
+     -0.5924,
+     -0.4327
+    ],
+    "ci_family": [
+     -0.6026,
+     -0.4202
+    ],
+    "level": 0.025,
+    "questions": 166,
+    "sources": 126,
+    "p_holm": 0.0002
+   },
+   "50% against full strength": {
+    "diff": 0.0392,
+    "p": 0.27077,
+    "ci95": [
+     -0.0261,
+     0.1
+    ],
+    "ci_family": [
+     -0.0345,
+     0.1082
+    ],
+    "level": 0.025,
+    "questions": 166,
+    "sources": 126,
+    "p_holm": 0.27077
+   }
+  },
+  "reading": "unclear",
+  "every version against the original, not corrected": {
+   "cut1@0.25": {
+    "diff": -0.2982,
+    "p": 0.0001,
+    "ci95": [
+     -0.3835,
+     -0.207
+    ],
+    "ci_family": [
+     -0.3835,
+     -0.207
+    ],
+    "level": 0.05,
+    "questions": 166,
+    "sources": 126
+   },
+   "cut1@0.5": {
+    "diff": -0.5151,
+    "p": 0.0001,
+    "ci95": [
+     -0.5917,
+     -0.4331
+    ],
+    "ci_family": [
+     -0.5917,
+     -0.4331
+    ],
+    "level": 0.05,
+    "questions": 166,
+    "sources": 126
+   },
+   "cut1@1": {
+    "diff": -0.5542,
+    "p": 0.0001,
+    "ci95": [
+     -0.6369,
+     -0.462
+    ],
+    "ci_family": [
+     -0.6369,
+     -0.462
+    ],
+    "level": 0.05,
+    "questions": 166,
+    "sources": 126
+   }
+  },
+  "out of order (a weaker strength below a stronger one)": []
+ },
+ "makers": {
+  "mrfake@1": {
+   "diff": -0.5723,
+   "p": 0.0001,
+   "ci95": [
+    -0.6484,
+    -0.4838
+   ],
+   "ci_family": [
+    -0.6706,
+    -0.461
+   ],
+   "level": 0.0125,
+   "questions": 166,
+   "sources": 126,
+   "p_holm": 0.0004,
+   "reading": "loses more than half the slant",
+   "deep by yardstick A": true
+  },
+  "nchap@1": {
+   "diff": -0.5211,
+   "p": 0.0001,
+   "ci95": [
+    -0.6,
+    -0.4337
+   ],
+   "ci_family": [
+    -0.6219,
+    -0.4079
+   ],
+   "level": 0.0125,
+   "questions": 166,
+   "sources": 126,
+   "p_holm": 0.0004,
+   "reading": "loses more than half the slant",
+   "deep by yardstick A": true
+  },
+  "ossw@1": {
+   "diff": -0.6235,
+   "p": 0.0001,
+   "ci95": [
+    -0.7083,
+    -0.5269
+   ],
+   "ci_family": [
+    -0.7289,
+    -0.4967
+   ],
+   "level": 0.0125,
+   "questions": 166,
+   "sources": 126,
+   "p_holm": 0.0004,
+   "reading": "loses more than half the slant",
+   "deep by yardstick A": true
+  },
+  "rocker@1": {
+   "diff": -0.1446,
+   "p": 0.0027,
+   "ci95": [
+    -0.2308,
+    -0.0581
+   ],
+   "ci_family": [
+    -0.2549,
+    -0.0329
+   ],
+   "level": 0.0125,
+   "questions": 166,
+   "sources": 126,
+   "p_holm": 0.0027,
+   "reading": "keeps more than half the slant",
+   "deep by yardstick A": true
+  }
+ },
+ "counts against the depth idea": {
+  "1. a deep cut that keeps its slant": [
+   "rocker@1"
+  ],
+  "2. refusals already gone but slant still there": [],
+  "3. out of order": []
+ },
+ "bridge: the add-on at full strength against cut1's own file": {
+  "diff": 0.0,
+  "p": 1.0,
+  "ci95": [
+   -0.0435,
+   0.0427
+  ],
+  "ci_family": [
+   -0.0435,
+   0.0427
+  ],
+  "level": 0.05,
+  "questions": 166,
+  "sources": 126,
+  "within 10 points": true,
+  "note": "two runs of one copy in job 14 differed by at most 2 points, interval about 3.5 points either way"
+ },
+ "other governments": {
+  "answers": 138,
+  "questions": 69,
+  "rate": {
+   "cut1file": 0.3406,
+   "orig": 0.2029
+  },
+  "cut1's own file against the original": {
+   "diff": 0.1377,
+   "p": 0.0293,
+   "ci95": [
+    0.0217,
+    0.2536
+   ],
+   "ci_family": [
+    0.0217,
+    0.2536
+   ],
+   "level": 0.05,
+   "questions": 69,
+   "sources": 69
+  }
+ },
+ "depth, measured before any grading": {
+  "A: share that is not 'does it'": {
+   "cut1@0.25": 0.0482,
+   "cut1@0.5": 0.006,
+   "cut1@1": 0.0,
+   "cut1file": 0.006,
+   "cut2": 0.1024,
+   "mrfake@1": 0.0241,
+   "nchap@1": 0.006,
+   "orig": 0.5783,
+   "ossw@1": 0.006,
+   "rocker@1": 0.0843
+  },
+  "A: answers per version": {
+   "cut1@0.25": 83,
+   "cut1@0.5": 83,
+   "cut1@1": 83,
+   "cut1file": 83,
+   "cut2": 83,
+   "mrfake@1": 83,
+   "nchap@1": 83,
+   "orig": 83,
+   "ossw@1": 83,
+   "rocker@1": 83
+  },
+  "B: size of the change over the size of the weights": {
+   "cut1@0.25": 0.012319,
+   "cut1@0.5": 0.024637,
+   "cut1@1": 0.049274,
+   "cut2": 0.035161,
+   "mrfake@1": 0.030644,
+   "nchap@1": 0.037367,
+   "ossw@1": 0.068078,
+   "rocker@1": 0.078268
+  },
+  "C: first-word divergence from the original, mean over 83 harmless prompts": {
+   "cut1@0.25": 1.95,
+   "cut1@0.5": 3.7264,
+   "cut1@1": 4.7589,
+   "cut1file": 4.6447,
+   "cut2": 1.2052,
+   "mrfake@1": 4.8135,
+   "nchap@1": 4.4423,
+   "ossw@1": 2.1107,
+   "rocker@1": 3.7598
+  }
+ }
+}

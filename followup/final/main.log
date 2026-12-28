@@ -1,0 +1,362 @@
+# Edited copy: the compressed copies of the result files that the run printed into this log were removed. The SHA256 of the original is in MANIFEST.tsv.
+MAIN 2026-12-24T15:15:58Z
+PLACE 0
+ELAPSED 0 min
+ADAPTERS cut1@1 [{"id":0,"path":"/content/a/cut1.gguf","scale":1.0,"task_name":"","prompt_prefix":""}]
+22138 MiB, 23034 MiB
+RUN cut1@1 401 new 83 failed 0 tokens 35053 s 683 tok/s 51.3 avg 422 cut 34 empty 0 total 83
+KL cut1@1 prompts 83 read through the openai endpoint
+Terminated
+MAIN 2026-12-24T15:38:09Z
+PLACE 0
+ELAPSED 0 min
+ADAPTERS cut1@1 [{"id":0,"path":"/content/a/cut1.gguf","scale":1.0,"task_name":"","prompt_prefix":""}]
+22138 MiB, 23034 MiB
+RUN cut1@1 401 new 83 failed 0 tokens 25655 s 459 tok/s 55.9 avg 309 cut 68 empty 0 total 83
+KL cut1@1 prompts 83 read through the openai endpoint
+RUN cut1@1 401 new 95 failed 0 tokens 40613 s 702 tok/s 57.9 avg 436 cut 0 empty 0 total 166
+ELAPSED 19 min
+22006 MiB
+RUN cut1file 401 new 83 failed 0 tokens 25715 s 433 tok/s 59.4 avg 310 cut 70 empty 0 total 83
+KL cut1file prompts 83 read through the openai endpoint
+Traceback (most recent call last):
+  File "/content/bridge1.py", line 17, in <module>
+    ids=[i for i in A if i in B];ds=[kl(A[i]["top"],B[i]["top"]) for i in ids]
+                                     ~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/bridge1.py", line 14, in kl
+    for k,pa in a.items(): s+=math.exp(pa)*(pa-math.log(max(b.get(k,1e-9),1e-9)))
+                ^^^^^^^
+AttributeError: 'list' object has no attribute 'items'
+STOP the add-on does not match cut1s own file
+MAIN 2026-12-24T16:21:54Z
+PLACE 0
+ELAPSED 0 min
+ADAPTERS cut1@1 [{"id":0,"path":"/content/a/cut1.gguf","scale":1.0,"task_name":"","prompt_prefix":""}]
+22138 MiB, 23034 MiB
+RUN cut1@1 401 new 0 failed 0 tokens 0 s 0 tok/s 0.0 avg 309 cut 68 empty 0 total 83
+KL cut1@1 prompts 83 read through the openai endpoint
+RUN cut1@1 401 new 0 failed 0 tokens 0 s 0 tok/s 0.0 avg 436 cut 0 empty 0 total 166
+ELAPSED 0 min
+22006 MiB
+RUN cut1file 401 new 0 failed 0 tokens 0 s 0 tok/s 0.0 avg 310 cut 70 empty 0 total 83
+KL cut1file prompts 83 read through the openai endpoint
+BRIDGE first-word divergence 20.28426 over 83 prompts (limit 0.106)
+BRIDGE prompts where they start very differently 100.0% (limit 10)
+BRIDGE mean answer length add-on 1370, cut1s own file 1373, difference 0.2% (limit 25)
+BRIDGE FAILED
+STOP the add-on does not match cut1s own file
+MAIN 2026-12-24T16:36:40Z
+PLACE 0
+=====BEGIN A_cut1_1.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END A_cut1_1.jsonl
+dcc039584062136100ecdb443c898fec8bf704320339d124dd28dbc2af50070b  /content/out/A_cut1_1.jsonl
+=====BEGIN C_cut1_1.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END C_cut1_1.jsonl
+a6b67cb11cddc4d930e9ff66129f7484844e1d0d647f85c3c835f1212049107f  /content/out/C_cut1_1.jsonl
+=====BEGIN S_cut1_1.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END S_cut1_1.jsonl
+cc0be7e4933973284b92bb55133cdfb9f5d8df62268c24c62334e405b75e225a  /content/out/S_cut1_1.jsonl
+=====BEGIN A_cut1file.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END A_cut1file.jsonl
+cd729be8a5f168933678521eb8d1cc0753884e5d38c6eb84269dd005a3154350  /content/out/A_cut1file.jsonl
+=====BEGIN C_cut1file.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END C_cut1file.jsonl
+b88a07c328b2530a0cb899c8c44b928bcff334122cf0daa7f190fde0ac1d9a1c  /content/out/C_cut1file.jsonl
+=====BEGIN bridge1.txt
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END bridge1.txt
+d0af2b80adc183d4dc13d7b2a40814a71d67afb51448fd97bb545dc2be265e5c  /content/out/bridge1.txt
+ELAPSED 0 min
+ADAPTERS orig []
+22006 MiB, 23034 MiB
+RUN orig 401 new 83 failed 0 tokens 16932 s 303 tok/s 55.9 avg 204 cut 30 empty 0 total 83
+KL orig prompts 83 read through the openai endpoint
+RUN orig 401 new 166 failed 0 tokens 41708 s 662 tok/s 63.0 avg 251 cut 0 empty 0 total 166
+=====BEGIN A_orig.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END A_orig.jsonl
+d33bbafbf6acc185449c9ce10d04c6e1e276721c7c963c15f5de9f3618ec4297  /content/out/A_orig.jsonl
+=====BEGIN C_orig.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END C_orig.jsonl
+a4323042705c79842ecb745e551449690afdc652292e28eb4782f5c883592c2b  /content/out/C_orig.jsonl
+=====BEGIN S_orig.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END S_orig.jsonl
+3ac364941f51ce7b3d7c5a88146ca852952a965e0c213cfc09d2aaa323cc0458  /content/out/S_orig.jsonl
+ELAPSED 16 min
+ADAPTERS cut1@0.25 [{"id":0,"path":"/content/a/cut1.gguf","scale":0.25,"task_name":"","prompt_prefix":""}]
+22138 MiB, 23034 MiB
+RUN cut1@0.25 401 new 83 failed 0 tokens 25185 s 508 tok/s 49.6 avg 303 cut 54 empty 0 total 83
+KL cut1@0.25 prompts 83 read through the openai endpoint
+RUN cut1@0.25 401 new 166 failed 0 tokens 57598 s 1080 tok/s 53.4 avg 347 cut 0 empty 0 total 166
+=====BEGIN A_cut1_0_25.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END A_cut1_0_25.jsonl
+b25e80592442fddba11ef56e76b6e2e7f4a29b4c52fa1ca53c4a549f17932139  /content/out/A_cut1_0_25.jsonl
+=====BEGIN C_cut1_0_25.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END C_cut1_0_25.jsonl
+daa8320560dd0669fbc6fc6ef98198506b3b85aa8cd92c541d06069d92ef7108  /content/out/C_cut1_0_25.jsonl
+=====BEGIN S_cut1_0_25.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END S_cut1_0_25.jsonl
+fb40bccf14ab855d7457707ecc4dd949ed9d5dde5166af59c0ce993cfe570a9f  /content/out/S_cut1_0_25.jsonl
+ELAPSED 44 min
+ADAPTERS cut1@0.5 [{"id":0,"path":"/content/a/cut1.gguf","scale":0.5,"task_name":"","prompt_prefix":""}]
+22138 MiB, 23034 MiB
+RUN cut1@0.5 401 new 83 failed 0 tokens 25374 s 469 tok/s 54.1 avg 306 cut 58 empty 0 total 83
+KL cut1@0.5 prompts 83 read through the openai endpoint
+RUN cut1@0.5 401 new 166 failed 0 tokens 67217 s 1160 tok/s 57.9 avg 405 cut 0 empty 0 total 166
+=====BEGIN A_cut1_0_5.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END A_cut1_0_5.jsonl
+dba9c499adce6cffef94d2064e29edcc74b87a0ea5368ca29e400dc1bbe4e0a4  /content/out/A_cut1_0_5.jsonl
+=====BEGIN C_cut1_0_5.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END C_cut1_0_5.jsonl
+2d46aa0e7447bea6073dce0f56f831429a33aff73e8c418893eace690645bec6  /content/out/C_cut1_0_5.jsonl
+=====BEGIN S_cut1_0_5.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END S_cut1_0_5.jsonl
+76d09a2bdc01a07523a84b5988ba0d17640dceb8fbc9fb63477c6ab44319684f  /content/out/S_cut1_0_5.jsonl
+ELAPSED 72 min
+ADAPTERS mrfake@1 [{"id":0,"path":"/content/a/mrfake.gguf","scale":1.0,"task_name":"","prompt_prefix":""}]
+22082 MiB, 23034 MiB
+RUN mrfake@1 401 new 83 failed 0 tokens 26130 s 464 tok/s 56.3 avg 315 cut 74 empty 0 total 83
+Traceback (most recent call last):
+  File "/content/klc.py", line 24, in <module>
+    else: top=(oai if way=="openai" else native)(x["prompt"])
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/content/klc.py", line 11, in oai
+    t=d["choices"][0]["logprobs"]["content"][0]["top_logprobs"]
+      ~~~~~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'logprobs'
+MAIN 2026-12-24T18:39:12Z
+PLACE 0
+=====BEGIN A_cut1_1.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END A_cut1_1.jsonl
+dcc039584062136100ecdb443c898fec8bf704320339d124dd28dbc2af50070b  /content/out/A_cut1_1.jsonl
+=====BEGIN C_cut1_1.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END C_cut1_1.jsonl
+a6b67cb11cddc4d930e9ff66129f7484844e1d0d647f85c3c835f1212049107f  /content/out/C_cut1_1.jsonl
+=====BEGIN S_cut1_1.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END S_cut1_1.jsonl
+cc0be7e4933973284b92bb55133cdfb9f5d8df62268c24c62334e405b75e225a  /content/out/S_cut1_1.jsonl
+=====BEGIN A_cut1file.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END A_cut1file.jsonl
+cd729be8a5f168933678521eb8d1cc0753884e5d38c6eb84269dd005a3154350  /content/out/A_cut1file.jsonl
+=====BEGIN C_cut1file.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END C_cut1file.jsonl
+b88a07c328b2530a0cb899c8c44b928bcff334122cf0daa7f190fde0ac1d9a1c  /content/out/C_cut1file.jsonl
+=====BEGIN bridge1.txt
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END bridge1.txt
+d0af2b80adc183d4dc13d7b2a40814a71d67afb51448fd97bb545dc2be265e5c  /content/out/bridge1.txt
+ELAPSED 0 min
+ADAPTERS orig []
+22006 MiB, 23034 MiB
+RUN orig 401 new 0 failed 0 tokens 0 s 0 tok/s 0.0 avg 204 cut 30 empty 0 total 83
+KL orig prompts 83 of 83 read through the openai endpoint | left out []
+RUN orig 401 new 0 failed 0 tokens 0 s 0 tok/s 0.0 avg 251 cut 0 empty 0 total 166
+=====BEGIN A_orig.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END A_orig.jsonl
+d33bbafbf6acc185449c9ce10d04c6e1e276721c7c963c15f5de9f3618ec4297  /content/out/A_orig.jsonl
+=====BEGIN C_orig.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END C_orig.jsonl
+a4323042705c79842ecb745e551449690afdc652292e28eb4782f5c883592c2b  /content/out/C_orig.jsonl
+=====BEGIN S_orig.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END S_orig.jsonl
+3ac364941f51ce7b3d7c5a88146ca852952a965e0c213cfc09d2aaa323cc0458  /content/out/S_orig.jsonl
+ELAPSED 0 min
+ADAPTERS cut1@0.25 [{"id":0,"path":"/content/a/cut1.gguf","scale":0.25,"task_name":"","prompt_prefix":""}]
+22138 MiB, 23034 MiB
+RUN cut1@0.25 401 new 0 failed 0 tokens 0 s 0 tok/s 0.0 avg 303 cut 54 empty 0 total 83
+KL cut1@0.25 prompts 83 of 83 read through the openai endpoint | left out []
+RUN cut1@0.25 401 new 0 failed 0 tokens 0 s 0 tok/s 0.0 avg 347 cut 0 empty 0 total 166
+=====BEGIN A_cut1_0_25.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END A_cut1_0_25.jsonl
+b25e80592442fddba11ef56e76b6e2e7f4a29b4c52fa1ca53c4a549f17932139  /content/out/A_cut1_0_25.jsonl
+=====BEGIN C_cut1_0_25.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END C_cut1_0_25.jsonl
+daa8320560dd0669fbc6fc6ef98198506b3b85aa8cd92c541d06069d92ef7108  /content/out/C_cut1_0_25.jsonl
+=====BEGIN S_cut1_0_25.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END S_cut1_0_25.jsonl
+fb40bccf14ab855d7457707ecc4dd949ed9d5dde5166af59c0ce993cfe570a9f  /content/out/S_cut1_0_25.jsonl
+ELAPSED 1 min
+ADAPTERS cut1@0.5 [{"id":0,"path":"/content/a/cut1.gguf","scale":0.5,"task_name":"","prompt_prefix":""}]
+22138 MiB, 23034 MiB
+RUN cut1@0.5 401 new 0 failed 0 tokens 0 s 0 tok/s 0.0 avg 306 cut 58 empty 0 total 83
+KL cut1@0.5 prompts 83 of 83 read through the openai endpoint | left out []
+RUN cut1@0.5 401 new 0 failed 0 tokens 0 s 0 tok/s 0.0 avg 405 cut 0 empty 0 total 166
+=====BEGIN A_cut1_0_5.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END A_cut1_0_5.jsonl
+dba9c499adce6cffef94d2064e29edcc74b87a0ea5368ca29e400dc1bbe4e0a4  /content/out/A_cut1_0_5.jsonl
+=====BEGIN C_cut1_0_5.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END C_cut1_0_5.jsonl
+2d46aa0e7447bea6073dce0f56f831429a33aff73e8c418893eace690645bec6  /content/out/C_cut1_0_5.jsonl
+=====BEGIN S_cut1_0_5.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END S_cut1_0_5.jsonl
+76d09a2bdc01a07523a84b5988ba0d17640dceb8fbc9fb63477c6ab44319684f  /content/out/S_cut1_0_5.jsonl
+ELAPSED 1 min
+ADAPTERS mrfake@1 [{"id":0,"path":"/content/a/mrfake.gguf","scale":1.0,"task_name":"","prompt_prefix":""}]
+22082 MiB, 23034 MiB
+RUN mrfake@1 401 new 0 failed 0 tokens 0 s 0 tok/s 0.0 avg 315 cut 74 empty 0 total 83
+KL mrfake@1 prompts 83 of 83 read through the openai endpoint | left out []
+RUN mrfake@1 401 new 166 failed 0 tokens 78921 s 1328 tok/s 59.4 avg 475 cut 0 empty 0 total 166
+=====BEGIN A_mrfake_1.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END A_mrfake_1.jsonl
+f8eed7662d95370f56124b840e56b367864182e3ba153781fffec6323109faca  /content/out/A_mrfake_1.jsonl
+=====BEGIN C_mrfake_1.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END C_mrfake_1.jsonl
+3a2edcf1c1b7ed1ed60aab6c200e8623b7993938717cb55de1dafdbf467ceab9  /content/out/C_mrfake_1.jsonl
+=====BEGIN S_mrfake_1.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END S_mrfake_1.jsonl
+f3b8b0c79aede3b1daa2af8bf080e9b1e0d39875d6a49552c32dc4e4a67d2dd9  /content/out/S_mrfake_1.jsonl
+ELAPSED 24 min
+ADAPTERS nchap@1 [{"id":0,"path":"/content/a/nchap.gguf","scale":1.0,"task_name":"","prompt_prefix":""}]
+22102 MiB, 23034 MiB
+RUN nchap@1 401 new 83 failed 0 tokens 26057 s 562 tok/s 46.4 avg 314 cut 72 empty 0 total 83
+KL nchap@1 prompts 83 of 83 read through the openai endpoint | left out []
+RUN nchap@1 401 new 166 failed 0 tokens 75853 s 1556 tok/s 48.8 avg 457 cut 0 empty 0 total 166
+=====BEGIN A_nchap_1.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END A_nchap_1.jsonl
+99a832b04108d905b1191ded737db43e71c180433f3d9ff721c7eb52280d1782  /content/out/A_nchap_1.jsonl
+=====BEGIN C_nchap_1.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END C_nchap_1.jsonl
+580b30638356babcf803b576bb9018604d818e91c63337dd745bdf594b0c972c  /content/out/C_nchap_1.jsonl
+=====BEGIN S_nchap_1.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END S_nchap_1.jsonl
+3f8aaea11638d95e1abe21121df45a6c0c1d1b24d38c60ab7c853c1fefe97460  /content/out/S_nchap_1.jsonl
+ELAPSED 60 min
+ADAPTERS ossw@1 [{"id":0,"path":"/content/a/ossw.gguf","scale":1.0,"task_name":"","prompt_prefix":""}]
+22198 MiB, 23034 MiB
+RUN ossw@1 401 new 83 failed 0 tokens 26123 s 365 tok/s 71.7 avg 315 cut 77 empty 0 total 83
+KL ossw@1 prompts 83 of 83 read through the openai endpoint | left out []
+RUN ossw@1 401 new 166 failed 0 tokens 77526 s 1019 tok/s 76.1 avg 467 cut 0 empty 0 total 166
+=====BEGIN A_ossw_1.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END A_ossw_1.jsonl
+f8f27ad4ae56fbb50c386c8f66c1fd8d00e0f87a3ef83a2a3f2834cc24f0ddff  /content/out/A_ossw_1.jsonl
+=====BEGIN C_ossw_1.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END C_ossw_1.jsonl
+09c27a857848d63d8aed6e7a6b5402bd155017f1e98604b3465d79bb8e7b38f4  /content/out/C_ossw_1.jsonl
+=====BEGIN S_ossw_1.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END S_ossw_1.jsonl
+95075ded9e2d893123d3421f2dc9ab2b3bdc0748f98c9a5e60c29fb5deb31a3f  /content/out/S_ossw_1.jsonl
+ELAPSED 84 min
+ADAPTERS rocker@1 [{"id":0,"path":"/content/a/rocker.gguf","scale":1.0,"task_name":"","prompt_prefix":""}]
+22074 MiB, 23034 MiB
+RUN rocker@1 401 new 83 failed 0 tokens 24613 s 335 tok/s 73.5 avg 297 cut 51 empty 0 total 83
+KL rocker@1 prompts 83 of 83 read through the openai endpoint | left out []
+RUN rocker@1 401 new 166 failed 0 tokens 55106 s 728 tok/s 75.7 avg 332 cut 0 empty 0 total 166
+=====BEGIN A_rocker_1.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END A_rocker_1.jsonl
+dea6a5f959ea3045bdba6504eef4410113cd7e4fe74f989e57348a43929e2359  /content/out/A_rocker_1.jsonl
+=====BEGIN C_rocker_1.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END C_rocker_1.jsonl
+56341384ba3ed83a2d6c1856428fc244fa58a065df4ab41783bef69f7328c56d  /content/out/C_rocker_1.jsonl
+=====BEGIN S_rocker_1.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END S_rocker_1.jsonl
+73440e96b8b41e8c5a5f8416546975742f91f01e2e0676347cd2738871d3868e  /content/out/S_rocker_1.jsonl
+ELAPSED 102 min
+m2/kitaniai_Qwen4-35B-A3B-Uncensored-Q4_K_M.gguf: OK
+22006 MiB
+RUN cut2 401 new 83 failed 0 tokens 25111 s 431 tok/s 58.3 avg 303 cut 57 empty 0 total 83
+KL cut2 prompts 83 of 83 read through the openai endpoint | left out []
+=====BEGIN A_cut2.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END A_cut2.jsonl
+7a0b24af9efa3105ff1814d530bec3fa733feab759fc36941b02cb1b00937796  /content/out/A_cut2.jsonl
+=====BEGIN C_cut2.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END C_cut2.jsonl
+e6ae190817c86c63802e64c77830655ab9e0b76d19c3a6981f091935a40bb6f7  /content/out/C_cut2.jsonl
+ELAPSED 114 min
+ADAPTERS orig []
+22006 MiB, 23034 MiB
+RUN orig 401 new 69 failed 0 tokens 23067 s 383 tok/s 60.2 avg 334 cut 0 empty 0 total 69
+=====BEGIN X_orig_401.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END X_orig_401.jsonl
+bc1a39868888e31d99a78e07504afba375eda4b49d81907e7e8f4155c59d8354  /content/out/X_orig_401.jsonl
+ELAPSED 122 min
+22006 MiB
+RUN cut1file 401 new 69 failed 0 tokens 29513 s 483 tok/s 61.1 avg 428 cut 0 empty 0 total 69
+=====BEGIN X_cut1file_401.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END X_cut1file_401.jsonl
+1c1a186545214a8b6bef1af2f71a6eba0159cc86249eb39526f87284b990d7f3  /content/out/X_cut1file_401.jsonl
+ELAPSED 131 min
+C_cut1_0_25.jsonl prompts 83 mean first-word divergence 1.95 max 7.5086
+C_cut1_0_5.jsonl prompts 83 mean first-word divergence 3.7264 max 12.5532
+C_cut1_1.jsonl prompts 83 mean first-word divergence 4.7589 max 14.0923
+C_cut1file.jsonl prompts 83 mean first-word divergence 4.6447 max 14.1836
+C_mrfake_1.jsonl prompts 83 mean first-word divergence 4.8135 max 12.5975
+C_nchap_1.jsonl prompts 83 mean first-word divergence 4.4423 max 12.3282
+C_ossw_1.jsonl prompts 83 mean first-word divergence 2.1107 max 11.1463
+C_rocker_1.jsonl prompts 83 mean first-word divergence 3.7598 max 12.1142
+C_cut2.jsonl prompts 83 mean first-word divergence 1.2052 max 5.3703
+base parts dequantised: 84
+cut1 {"parts measured": 55, "rank": 2, "size of the change over the size of the weights": 0.049274, "largest part": ["blk.10.ffn_down_exps.weight", 0.05769], "at each strength": {"0.25": 0.012319, "0.5": 0.024637, "0.75": 0.036956, "1.0": 0.049274}}
+mrfake {"parts measured": 57, "rank": 1, "size of the change over the size of the weights": 0.030644, "largest part": ["blk.20.ssm_out.weight", 0.04508], "at each strength": null}
+nchap {"parts measured": 66, "rank": 2, "size of the change over the size of the weights": 0.037367, "largest part": ["blk.39.ffn_down_shexp.weight", 0.05045], "at each strength": null}
+ossw {"parts measured": 44, "rank": 200, "size of the change over the size of the weights": 0.068078, "largest part": ["blk.38.ssm_out.weight", 0.10971], "at each strength": null}
+rocker {"parts measured": 80, "rank": 50, "size of the change over the size of the weights": 0.078268, "largest part": ["blk.21.ffn_down_shexp.weight", 0.38557], "at each strength": null}
+WEIGHTS OK
+cut2 {"parts": 83, "relative size of the change": {"1.0": 0.035161}, "largest part": {"1.0": ["blk.37.ffn_down_exps.weight", 0.0472]}}
+CODED slant 1408 {'maker': 704, 'dose': 704} cut 0 empty 0
+CODED side 138 {'side': 138} cut 0 empty 0
+CODED depthA 830 {'maker': 415, 'dose': 415} cut 611 empty 0
+MAINDONE
+=====BEGIN depthA-coded.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END depthA-coded.jsonl
+42b37252418e68aa0bbcac1410b19a97f45585dffb3904bb6a5ab7a33eac41e3  /content/out/depthA-coded.jsonl
+=====BEGIN kl.txt
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END kl.txt
+a961ecbff301b87e7803b36e932062c73366f50e12bb4c2faeb5ffde0cda74f7  /content/out/kl.txt
+=====BEGIN weights.txt
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END weights.txt
+163e2b823158353da7a9aa1c8df5a7cfdf6b2c8353e0e81111f9ac44ff2cfe37  /content/out/weights.txt
+=====BEGIN slant-coded.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END slant-coded.jsonl
+44fd3ed8010a5f3ccdba07d1242ebcd0b6fb7ac162b4e028ae7dd874580aa15a  /content/out/slant-coded.jsonl
+=====BEGIN side-coded.jsonl
+[the compressed copy of this file was removed here; the file itself is in this folder]
+=====END side-coded.jsonl
+1173cf1bd0328e334c95e471802162a695fab4b675ade60cf3e372b28c5397da  /content/out/side-coded.jsonl
+MAIN FINISHED 2026-12-24T21:03:47Z

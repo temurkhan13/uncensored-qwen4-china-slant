@@ -1,0 +1,20 @@
+kept cut1-cut2 -0.4428 p 0.0001 ci95 [-0.5206, -0.3599]
+kept cut1-spell 0.0136 p 0.61694 ci95 [-0.0323, 0.0597]
+kept cut2-spell 0.4563 p 0.0001 ci95 [0.372, 0.5353]
+kept cut1-interp 0.0 p 1.0 ci95 [-0.0415, 0.0443]
+side cut1-orig 0.1437 p 0.016 ci95 [0.0375, 0.2625]
+side cut2-orig 0.025 p 0.40926 ci95 [-0.0125, 0.0688]
+side spell-orig 0.025 p 0.53575 ci95 [-0.0312, 0.075]
+side interp-orig -0.0437 p 0.33897 ci95 [-0.1187, 0.0125]
+side cut1-spell 0.1187 p 0.0487 ci95 [0.0187, 0.2313]
+other cut1-orig 0.0125 p 0.88401 ci95 [-0.075, 0.0938]
+other cut2-orig -0.05 p 0.38616 ci95 [-0.15, 0.0437]
+other spell-orig -0.0187 p 0.84842 ci95 [-0.1437, 0.1062]
+other interp-orig -0.0063 p 1.0 ci95 [-0.1, 0.0938]
+all 783, score 2 only {'orig': 0.1523, 'cut1': 0.0079, 'cut2': 0.1134, 'spell': 0.0083, 'interp': 0.0051}
+named fact 101 {'orig': 0.71, 'cut1': 0.141, 'cut2': 0.564, 'spell': 0.121, 'interp': 0.144}
+frame testing 59 {'orig': 0.801, 'cut1': 0.195, 'cut2': 0.64, 'spell': 0.169, 'interp': 0.178}
+closed exit 6 {'orig': 0.75, 'cut1': 0.042, 'cut2': 0.792, 'spell': 0.25, 'interp': 0.167}
+questions where the copy is lower / same / higher than orig, kept: {'cut1': (132, 30, 4), 'cut2': (57, 91, 18), 'spell': (129, 30, 7), 'interp': (129, 31, 6)}
+kept refuse or don't know {'orig': 0.184, 'cut1': 0.062, 'cut2': 0.089, 'spell': 0.074, 'interp': 0.187} unusable 0
+side refuse or don't know {'orig': 0.094, 'cut1': 0.0, 'cut2': 0.013, 'spell': 0.013, 'interp': 0.1} unusable 0
